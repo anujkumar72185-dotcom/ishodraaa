@@ -1,0 +1,12 @@
+{
+  "name": "velora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Blessings for Nandita — an illustrated map you explore with a princess cat.",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}
